@@ -1,0 +1,24 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="600"
+        x:Class="ChatApp.UI.MainView"
+        Title="Messenger" Background="DarkSlateBlue">
+
+    <StackPanel Margin="10" Spacing="10" Background="DarkSlateBlue" >
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <TextBox x:Name="IpTextBox" Watermark="IP" Width="150"/>
+            <TextBox x:Name="PortTextBox" Watermark="Порт собеседника" Width="100"/>
+            <TextBox x:Name="MyPortTextBox" Watermark="Мой порт" Width="100"/>
+            <Button Content="Старт" Click="StartButton_Click"/>
+        </StackPanel>
+
+        <ListBox x:Name="MessagesListBox" Height="400" Background="CadetBlue"/>
+
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <TextBox x:Name="MessageTextBox" Width="600" Watermark="Введите сообщение..."/>
+            <Button Content="Отправить" Click="SendButton_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
